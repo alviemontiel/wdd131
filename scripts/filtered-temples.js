@@ -55,7 +55,7 @@ const temples = [
         imageUrl:
             "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/mexico-city-mexico/400x250/mexico-city-temple-exterior-1518361-wallpaper.jpg"
 },
-    // Added 3+ more temples to meet assignment requirements
+    // 3+ more temples to meet assignment requirements
     {
         templeName: "Cebu City Philippines",
         location: "Cebu City, Philippines",
@@ -136,7 +136,7 @@ document.getElementById("small").addEventListener("click", (e) => {
     displayTemples(smallTemples);
 });
 
-// Footer dynamic data
+// Footer 
 document.getElementById("currentyear").textContent = new Date().getFullYear();
 document.getElementById("lastModified").textContent = document.lastModified;
 

@@ -15,9 +15,11 @@ header {
 nav ul {
     list-style: none;
     padding: 0;
+    margin: 1rem 0 0 0;
     display: flex;
-    justify-content: center;
-    gap: 1.5rem;
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
 }
 
 nav a {
@@ -82,11 +84,19 @@ figure img {
     border-radius: 4px;
 }
 
-
 footer {
     text-align: center;
     padding: 1.5rem;
     background-color: #5c2d91;
     color: #fff;
     margin-top: 3rem;
+}
+
+/* Media Queries */
+@media (min-width: 600px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1.5rem;
+    }
 }
