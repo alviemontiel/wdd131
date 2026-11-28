@@ -1,0 +1,92 @@
+body {
+    font-family: Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #5c2d91;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+main h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.res-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+figure {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 0;
+}
+
+figure h3 {
+    margin-top: 0.5rem;
+    color: #222;
+}
+
+figure p {
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.label {
+    font-weight: bold;
+    color: #333;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 400 / 250;
+    object-fit: cover;
+    margin-top: 1rem;
+    border-radius: 4px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #5c2d91;
+    color: #fff;
+    margin-top: 3rem;
+}
